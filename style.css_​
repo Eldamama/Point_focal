@@ -1,0 +1,77 @@
+/* Style Global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* LOGO POINT FOCAL */
+.logo-container { text-align: center; margin: 25px 0; }
+.logo-text { font-size: 2.2rem; text-transform: uppercase; }
+.point-part { font-weight: 300; color: #7f8c8d; }
+.central-dot { color: #f1c40f; font-size: 2.8rem; position: relative; top: 3px; }
+.focal-part { font-weight: 800; color: #2c3e50; }
+
+/* BOXES */
+.info-box {
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    max-width: 400px;
+    margin-bottom: 20px;
+    border-left: 5px solid #f1c40f;
+}
+
+#status-box {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    font-weight: bold;
+}
+.inactive { background: #ffebee; color: #c62828; }
+.active { background: #e8f5e9; color: #2e7d32; }
+
+/* BOUTONS PRINCIPAUX */
+button {
+    width: 100%;
+    max-width: 400px;
+    padding: 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-main { background: #2c3e50; color: white; }
+.btn-victory { background: #f1c40f; color: #000; display: none; }
+
+/* BOUTONS SOCIAUX */
+.social-section {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    width: 100%;
+    max-width: 400px;
+}
+.social-title { font-size: 0.8rem; color: #7f8c8d; margin-bottom: 10px; }
+.btn-social {
+    display: block;
+    text-decoration: none;
+    padding: 12px;
+    margin: 10px auto;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    width: 80%;
+}
+.btn-tg { background-color: #0088cc; }
+.btn-yt { background-color: #bb0000; }

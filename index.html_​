@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POINT FOCAL - Mutualisation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="logo-container">
+        <span class="logo-text">
+            <span class="point-part">POINT</span>
+            <span class="central-dot">•</span>
+            <span class="focal-part">FOCAL</span>
+        </span>
+    </div>
+
+    <section class="info-box">
+        <p><strong>💡 CONCEPT : ZÉRO PUBLICITÉ</strong></p>
+        <p>Nous concentrons notre attention au lieu de payer la pub. Regardez 60s, activez votre flux.</p>
+    </section>
+
+    <div id="status-box" class="inactive">STATUT : INACTIF</div>
+
+    <div id="step-youtube">
+        <button class="btn-main" id="btn-video">1. VISIONNER LA PRÉSENTATION (60s)</button>
+        <div id="video-container" style="display:none; width:100%;"></div>
+    </div>
+
+    <div id="step-victory">
+        <button class="btn-victory" id="btn-register">2. PRENDRE MA PLACE SUR VICTORY</button>
+    </div>
+
+    <div class="social-section">
+        <p class="social-title">REJOIGNEZ LA COMMUNAUTÉ</p>
+        <a href="#" class="btn-social btn-tg">TELEGRAM</a>
+        <a href="#" class="btn-social btn-yt">YOUTUBE</a>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
